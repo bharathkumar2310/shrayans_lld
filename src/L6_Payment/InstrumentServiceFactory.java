@@ -15,7 +15,7 @@ public class InstrumentServiceFactory {
             return upiInstrumentService;
         }
         else if(instrumentType == InstrumentType.CARD) {
-            return upiInstrumentService;
+            return cardInstrumentService;
         }
         else if(instrumentType == InstrumentType.BANK) {
             return bankInstrumentService;
