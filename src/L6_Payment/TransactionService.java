@@ -62,7 +62,7 @@ public class TransactionService {
         if(isSuccess) {
             transaction.setTransactionStatus(TransactionStatus.SUCCESS);
         } else {
-            transaction.setTransactionStatus(TransactionStatus.FAILED);
+            transaction.setTransactionStatus(TransactionStatus.DENIED);
 
         }
 
